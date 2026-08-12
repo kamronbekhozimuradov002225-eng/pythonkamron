@@ -1,0 +1,12 @@
+# Python Web Studio — Pyodide WASM Ecosystem Packages
+# These packages are pre-compiled to WebAssembly and can be dynamically installed via Pyodide.
+
+numpy>=1.26.0
+pandas>=2.1.0
+matplotlib>=3.8.0
+scipy>=1.11.0
+sympy>=1.12
+pillow>=10.0.0
+requests-wasm>=0.1.0
+python-dateutil>=2.8.2
+pytz>=2023.3

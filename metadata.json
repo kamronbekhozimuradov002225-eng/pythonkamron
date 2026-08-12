@@ -1,0 +1,6 @@
+{
+  "name": "Python IDE & Interpreter",
+  "description": "Full-featured Python web IDE and interactive runtime with code editor, live execution engine, REPL terminal, package support, matplotlib/turtle graphics, and Gemini AI code assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
